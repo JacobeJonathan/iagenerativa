@@ -1,4 +1,4 @@
-# Asistente Legal DPNNA
+# Asistente Legal
 
 MVP de gestión documental, consultas legales y redacción asistida definido por
 `proceso.md`.
